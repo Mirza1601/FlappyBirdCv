@@ -19,7 +19,7 @@ bird_img=pygame.transform.scale(bird_img,(bird_img.get_width()/6,bird_img.get_he
 bird_frame=bird_img.get_rect()
 bird_frame.center=(window_size[0]//6,window_size[1]//2)
 pipe_frames=deque()
-pipe_img=pygame.image.load("pipe_sprite_single.png ")
+pipe_img=pygame.image.load("pipe_sprite_single.png")
 pipe_starting_template=pipe_img.get_rect()
 space_between_pipes=250
 
